@@ -1,0 +1,83 @@
+{
+  "id": "msg_011ChznSu2pesLd7zTrLjLd4",
+  "container": null,
+  "content": [
+    {
+      "text": "Yes, gift cards expire. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "How long it lasts\nA gift card is valid for 24 months from the day it was bought. ",
+          "document_index": 0,
+          "document_title": "Gift cards: How long it lasts",
+          "end_char_index": 81,
+          "start_char_index": 0,
+          "type": "char_location"
+        }
+      ],
+      "text": "A gift card is valid for 24 months from the day it was bought.",
+      "type": "text"
+    },
+    {
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "You can check the balance and expiry date under Account > Gift cards.",
+          "document_index": 0,
+          "document_title": "Gift cards: How long it lasts",
+          "end_char_index": 150,
+          "start_char_index": 81,
+          "type": "char_location"
+        }
+      ],
+      "text": "You can check the balance and expiry date under Account > Gift cards.",
+      "type": "text"
+    },
+    {
+      "text": " You can also buy one for your dad in any amount ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Buying a gift card\nGift cards come in any amount from £10 to £100. ",
+          "document_index": 1,
+          "document_title": "Gift cards: Buying a gift card",
+          "end_char_index": 67,
+          "start_char_index": 0,
+          "type": "char_location"
+        }
+      ],
+      "text": "from £10 to £100.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1349,
+    "output_tokens": 133,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

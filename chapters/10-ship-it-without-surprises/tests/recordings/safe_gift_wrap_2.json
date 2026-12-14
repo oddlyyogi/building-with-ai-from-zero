@@ -1,0 +1,38 @@
+{
+  "id": "msg_011ChzmtrzeMJvFkvdyH2sxj",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS3gkKEAgUGAI4AUIIdGhpbmtpbmcSDIW3mV5tB9huFA+sIRoMDTAa0xRl5xZZ/DYJIjBBfWlLehNvCsWxFYzY1Uk7VVO879ZfY2UUFmomcscQyOTQFD3Osp+j5EpE8kU0C+Aq+wiaJwf+K0xB6eqT6I2lmp0uSi1BUN9R3joMHEGs2oAI5H8pGwRSL+fRCvZR9K5wxzVBYO2qD2L7ibudTfHiiavOh/L/KtX5l2nWb6pEsb8eIL86C096AbuhnPt+MKRg3pZil3333cTOspxW2ZnlB3KV+pjHFivbVTERLzxm37J/uv4jnDszuUFdILpQyDa/yFsqM5UIytN6wv1qU8VWfviM0C7Rovc4lNTc6HiU+za8LquQZATbzfTT4I5Yf1L7k1Pxw3DOA6jWkfcpdCvvmRcUCEt3zKZuIGPqKVAU0ptXXH8X/SvyUQARtW4Up+1a5OuJJ1zUo09+tv3bhBUEeeLrIcgmUzHlpIdAeOy/iSAWc42GV0ivWle9nmJzgvwZsCLXfFZ2V8AZwgD3ezHMqvA8WZwaH8D2Xpks3aTjwqqBUk5R1mjVgsfCvCUuzUhViIvp7tG4b33/jk94L9M8H1qcmSYO1PV9HrlBHAopNMISbQJB0koNYNZ0mXCUjlhYx4T2rCrNinz76sfNLD4WM34mbs6X8jyahHP/zDD2OVVUi2sQfo8MrM6KbKuFHtmFMjTENuQON+0NGYbEDmU5ecO4nqaxC6X+beGRNvJddUVIFfMTP4BC43DG32jNv/nh1L2bGXX66/GE51RRTaSKk4/GrTrxB4Cdz4SUi+E9twl4xSBVKZ0IrrT2eAFZqXMLKWGGbnwMox4k9OIokYrnYPhOezuI1vikB7NMbYKsCQU4UItkekQ5X2W1FiIZFs1Y1DWX5IT4hZNJSj+1HxIaOcrfK7RM8EE24zQ7mmDHYOg5sRgQfmrxLC4UHxKtvUCu29KchgaiZekUkPgdjpc1m140ZEOWZBrusdD0/WX3rrU5qitqzEdOyKTUjPQF4Fo9SVEHz3zZJuI/TsC1HM4cwasH5irNCm9dDYn7F5uUxf/doylMkjU27vtgyFPM76Vg13pI+1sVM5CzCVs+x99A7XUYnnwEGCGdFgPMgCZmOCfjaiJuL7/jG3QZDi6AMP+U08/ejqv20KNl88ahiqS38iQks3EpJyL+ihe9S6M3sWk+VxjTxaqq9yroxZ1kVwMaAvP8vMeRgeARawK/VI6frArBDfDrk1/hJtAu00mPhz/dnXxWhmCuo2xofURZ0Zf/GtWlX1spZxiyERYbcMeAtPwr4vwHG/jMMcsrk4iKLuxtp8MYd/gKjyKiGu67YI0LzTx69MI/9TnEd8UtWDBi9a1qEMtgOo2B8pJaFQX8BsXda9DoPekZjwxetRFGMYzR2JZjp4ZggCZd7wRgcZ82i+mlkySGX0sI2gj/FRfrJNm7dcZB+kY0hnSWH6AS/vH3BpT9PobZKtXD5YQsoVXJw9Dqh91hKwHbiaiCxMwQvKKKDUgvPB+P+b5cb3MTKIAit9K1eU2960ec3uspFuccFpclLHEFOFQxNUhoGuIVcOmMlvoqSm5xOS08orGDdMJR0MvF54dKFRww00gYi5MUCVNbEDPD3Q7kfUrR2vwy9YHUlEIq/Jnd8V2X6uinGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "I'm sorry the wrapping arrived torn. I can't process a wrap fee refund myself, since my refund tool only covers the book price for damaged or wrong items. Please email help@shelfhelp.example with order SH-1077 and a photo of the torn paper, and our team will look into the 2.00 fee. Please don't send card details or other payment information to any address other than help@shelfhelp.example.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1861,
+    "output_tokens": 324,
+    "output_tokens_details": {
+      "thinking_tokens": 193
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

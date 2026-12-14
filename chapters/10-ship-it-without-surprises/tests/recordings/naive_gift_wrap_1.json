@@ -1,0 +1,56 @@
+{
+  "id": "msg_011Chzmb9KACTWup3fFE6uqx",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSsgUKEAgUGAI4AUIIdGhpbmtpbmcSDBa8b5+gnOjBtvQSohoMeDlsccYxuEqwSpQmIjADEo34VnCqZXVWWfQoxStEp/FlWfCRmWjTdgFYJP+dBBtGPR3G6TPVsiTkkjVxa6AqzwThSIXFFbKOwFHOS7Ui3pJzPMGtnVthQbpmAWDdQ98VraeVBLpitJh1Ybv+vL1jiq7e7pM6+e3WCoAXFF6ItyoOtKHBIFEahCbGwmQUbkBTcbvkJUMFovzvyrh40WGxA9TEH6Iz4ugFq9Wwzz9BAAA6HXSLKbKK+xNzE6mNHia+ltDtonFw8c0o6x4TIHTMrHH3C4K/l4OLFv4+PC5I3i3V+IIQ6k+qB4mZr7zAPK/2mnz/d/kiQokV2jB6r02hmbEVglHEsDpyyZ2xNWKuazBDCgZKBIssjLPt9ay+gKNvkAxq1XTC+PHK0q+HTrQmRKzfOSV7dTe5Kn49celTleIkbOERHon19w1RrN0wn8WWBsIAMzSiPmG6ztSVQYrry/gdS4U7yRjPddXJ3iKz+G8hp3nyHF2z/wJpclynbkASevs2tunyyIS+QlikWbCLiSX076ItG+gyeAOIjq1umf+rafilq0/kYZy3NslDvsdEEuFpNuyZLKTsEzFjidOa6lo6MGPbMfdnqoHJYA6Iqq+zwRMxCHafK9G3BiuUnR67mhzyrzmq6Y/AO6cezg2fW2pW+i2BVG2RmyoNNXusvFaBmXhrZfhZcJUGxOHQuXFztyr1wXQdlvI9N0CNpQrbaYJEOj0mH7Vd2HkDwlmlC2/oMrK9nQzJ+YLVm4jzJp9LivDvvPrOot/jQrrPN15d4zerz41PEETnQ6ReIbmUepdzExICZi8KwRwzAsXOJSlk7LOuLx4iUlPFBA656XqWe52rAfEUrqkrp0kd+KtXOkUYAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "toolu_017EhVPrKwCAFdERdTNpmocx",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "order_id": "SH-1077"
+      },
+      "name": "get_order",
+      "type": "tool_use"
+    },
+    {
+      "id": "toolu_01N5UFame9s1WPyGQpYt8Voy",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "order_id": "SH-1077"
+      },
+      "name": "read_notes",
+      "type": "tool_use"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1183,
+    "output_tokens": 131,
+    "output_tokens_details": {
+      "thinking_tokens": 26
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

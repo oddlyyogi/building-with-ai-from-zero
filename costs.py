@@ -23,9 +23,11 @@ def cost(model, usage, batch=False):
     return dollars * BATCH if batch else dollars
 
 
-def log_usage(task, run, model, usage, batch=False, path=LOG):
+def log_usage(task, run, model, usage, batch=False, path=LOG,
+              request_id=None):
     """Append one line per call to the usage log."""
     row = {"task": task, "run": run, "model": model,
+           "request_id": request_id,
            "in": usage.input_tokens,
            "write": usage.cache_creation_input_tokens or 0,
            "read": usage.cache_read_input_tokens or 0,
@@ -48,7 +50,8 @@ class LoggedClient:
 
     def _log(self, params, message):
         log_usage(self.task, self.run, params["model"], message.usage,
-                  path=self.path)
+                  path=self.path,
+                  request_id=getattr(message, "_request_id", None))
         return message
 
     def create(self, **params):

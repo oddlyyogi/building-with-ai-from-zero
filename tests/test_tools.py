@@ -24,7 +24,7 @@ def test_search_books_matches_title_or_author(shop_db):
 
 
 def test_every_tool_has_a_function():
-    names = [t["name"] for t in tools.AGENT_TOOLS]
+    names = [t["name"] for t in tools.AGENT_TOOLS + [tools.NOTES_TOOL]]
     assert names == list(tools.FUNCTIONS)
 
 

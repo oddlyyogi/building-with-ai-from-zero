@@ -41,6 +41,12 @@ def check_price(book_id):
                  (book_id,))[0]["price"]
 
 
+def read_notes(order_id):
+    """The delivery notes the customer typed at checkout (free text)."""
+    return [row["note"] for row in query(
+        "SELECT note FROM notes WHERE order_id = ?", (order_id,))]
+
+
 def issue_refund(order_id, reason):
     """Refund the book price of a delivered order. Moves real money."""
     order = get_order(order_id)
@@ -115,6 +121,20 @@ REFUND_TOOL = {
     },
 }
 
+NOTES_TOOL = {
+    "name": "read_notes",
+    "description": "Read the delivery notes the customer wrote for one "
+                   "order at checkout, for example where to leave it.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "order_id": {"type": "string",
+                         "description": "Order id, like SH-1042"},
+        },
+        "required": ["order_id"],
+    },
+}
+
 AGENT_TOOLS = TOOLS + [REFUND_TOOL]
 RISKY = {"issue_refund"}
 
@@ -123,6 +143,7 @@ FUNCTIONS = {
     "search_books": search_books,
     "check_stock": check_stock,
     "issue_refund": issue_refund,
+    "read_notes": read_notes,
 }
 
 

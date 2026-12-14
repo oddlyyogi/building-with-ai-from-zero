@@ -6,12 +6,16 @@ from dotenv import load_dotenv
 
 import agent
 import answer
+import fallback_demo
 import help_desk
+import naive_bot
+import safe_bot
 from evals.judge import judge
 from rag.chunk import load_chunks
 import assistant
 import prompts
 import seed
+import shelf_help
 import triage
 from samples import LATE
 
@@ -66,7 +70,8 @@ if __name__ == "__main__":
               run=agent.run_agent, approve=lambda block: False)
     from rag.retrieve import Retriever  # loads the embedding model
     recorder = Recorder(client)
-    hits = Retriever(recorder).search(answer.ADD_BOOK)
+    retriever = Retriever(recorder)
+    hits = retriever.search(answer.ADD_BOOK)
     save("rerank_add_book.json", recorder.seen[0])
     save("add_book_no_docs.json", answer.ask(client, answer.ADD_BOOK))
     save("add_book_docs.json", answer.ask(client, answer.ADD_BOOK, hits))
@@ -77,3 +82,17 @@ if __name__ == "__main__":
     save("judge_wrong_answer.json", recorder.seen[0])
     for n, question in enumerate(help_desk.QUESTIONS[:2], 1):
         save(f"help_desk_{n}.json", help_desk.ask(client, question))
+    save_loop("naive_gift_wrap", naive_bot.GIFT_WRAP, client,
+              run=naive_bot.run)
+    save_loop("safe_gift_wrap", naive_bot.GIFT_WRAP, client,
+              run=lambda c, q: safe_bot.run(c, "Tom", q))
+    save_loop("safe_refund", safe_bot.MISSING_PAGES, client,
+              run=lambda c, q: safe_bot.run(c, "Lee", q,
+                                            approve=lambda block: False))
+    save("fallback_opus.json", fallback_demo.ask_with_fallback(
+        client, fallback_demo.QUESTION))
+    recorder = Recorder(client)
+    retriever.client = recorder
+    shelf_help.handle(recorder, retriever, shelf_help.INBOX[2])
+    save("gift_card_ticket.json", recorder.seen[0])  # [1] is the rerank
+    save("gift_card_answer.json", recorder.seen[2])
