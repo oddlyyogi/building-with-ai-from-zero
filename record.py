@@ -5,6 +5,7 @@ import anthropic
 from dotenv import load_dotenv
 
 import agent
+import answer
 import assistant
 import prompts
 import seed
@@ -55,3 +56,7 @@ if __name__ == "__main__":
               run=agent.run_agent, approve=lambda block: True)
     save_loop("refund_declined", agent.LOOSE_PAGES, client,
               run=agent.run_agent, approve=lambda block: False)
+    from rag.search import Searcher  # loads the embedding model
+    hits = Searcher().search(answer.ADD_BOOK)
+    save("add_book_no_docs.json", answer.ask(client, answer.ADD_BOOK))
+    save("add_book_docs.json", answer.ask(client, answer.ADD_BOOK, hits))

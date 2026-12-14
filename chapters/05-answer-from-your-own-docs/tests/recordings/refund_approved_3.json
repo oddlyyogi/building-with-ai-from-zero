@@ -1,0 +1,38 @@
+{
+  "id": "msg_011ChxnedcTCcBpuASZ6CCJj",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS+QgKEAgUGAI4AUIIdGhpbmtpbmcSDMplA+8qlkn5+JnMahoMkjSQkukgQmBgzu9iIjD+vJ9AOvTRdD9YlfkCDO/iXIsy9h+stwHzI/FI8pfP14ohO9npnTmYL5vn28LECj8qlghoc4nnXxzVe7fdSBQHmyxtaxpykPYXOIeYopVWG1+ia8gSaIsYKVTvYe4WvNsoO92m5fhP8oa62arvQc7xm6R8gB+9H815EZBO3+mwcPtzTf/CZGc12pJG1uu8PLe8dsxKdO3icQ61Ybo87U6wC/1mJcFIt2EJpS1j9Vwzegdp5RlMrz+WKeTlIGeJDk0eOttyDuAue200DI1QTpEd1qTnt1ttINCvbmaTg22ZGcvjx+CemPedZ3whhbhA10twy8exB3xjCYPx/Tn+dyOrIcODag0wiIZ0TMAI4Th08RP4o9HmGjicg3F5q/fqaTIJzRuB+kWAMh1twunmtXyu0WV8QzgQNbKKeGhsXO/BmLNevY8tfXm+Qygt6ibwHIIlhziMHUrKa9hE2XhmTKPuFOoTsuQA3PzX6ax8rWi7iPWNgQHRr4glvAsMMHz6laszT9SJ8nrzDqzBdFhLopwV8ztCZ8lx6TCZniq/6nLl515QU2kwBYVKh+bn4rlzZUwvfAGTRNWV7ZitGyaizEOijeSWBuPnoh8ghw/+498GTKDpt5RvtOBwelZABGYL22XtwCT/p0/cVYq7beyFQxPbG3tDHgqoeHAmzY1w9/eeT1a+8UpAsHtP+x3PGzm8Znhi8xipXTfu5uK+XojeD+U+wB3ObXsnAcnA0WGrWsDBafscH/1jikn18Oo6ZCAnCIl52SixNQhte4iM8fYMZZk5MYmV7cH+NdCkUh75eI3iQhE7Exfz6qgp//yA3Q5nzU2bR8UGS4tKI25ltRI/cVlDxEv8xaQb9ZLN/D9Ex/cSSm89ysX2/BBxkG0gMsX5tb8HQ7328BAiIU3J5zwXzFQZURspYbIq7zWhtTeZ1fAkef77MPkpkfKCuKDzYNZF91J40ImNkp//Q5UQ11HvgNxJwjGfJmrEYWUSnHgGC/PPUqD97OxqppYlqZip//3WA/h9ybQYScovJF3eqe/0wH0osjgY5/gqYlz0M2Q2WFylUD5V5zOfJXKWzEezmZvDw3a1c58JbZud8I28LZyo2x4MWvAIn/gylrwNf7rdBxwTtNRLGEzqCgOUdVtzgXheur94WMUvRjNG1K8MDgBorFUyHvyfTHdv62abVmj4aDH9xddwGusSaRs0S79UsV08vDTv6+N2XDFNVNPTFzxGNA4pzg18W5lnBkb3d0R5a541nx8GDmW5eixjwTkRd9M81nsHhMmPstdyenRJ7lej5bl86k0Nrq50QfIVnracQ4kCWPruhCLcYeDENeTdW3P9Qa+e5Lr2rhHEpCaCYTAA6uzKiNXy7y+qnjwGKmm59tRs8oGuLr3tWFdIM/Ya/r3OOZAuxG5dqo0/bOfpjwmwbfsjEqW/N1Xn1vmpa/gkBc4ocElFcJki+Ir7whgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "I'm sorry your book arrived damaged, Tom. I've processed a refund of 9.50 for order SH-1077, which covers the book price. Postage isn't refundable under our policy. Thanks for letting us know.\n\nShelf Help",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1329,
+    "inference_geo": "global",
+    "input_tokens": 363,
+    "output_tokens": 246,
+    "output_tokens_details": {
+      "thinking_tokens": 166
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

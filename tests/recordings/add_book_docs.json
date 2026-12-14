@@ -1,0 +1,65 @@
+{
+  "id": "msg_011ChxoSEcdKHVMLXYtcPyEa",
+  "container": null,
+  "content": [
+    {
+      "text": "No, books can't be added to an order that has already been placed. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Adding a book\nWe cannot add books to an order that has been placed. ",
+          "document_index": 0,
+          "document_title": "Changing or cancelling an order: Adding a book",
+          "end_char_index": 68,
+          "start_char_index": 0,
+          "type": "char_location"
+        }
+      ],
+      "text": "We cannot add books to an order that has been placed.",
+      "type": "text"
+    },
+    {
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Place a second order instead; UK orders over £30 still ship free.",
+          "document_index": 0,
+          "document_title": "Changing or cancelling an order: Adding a book",
+          "end_char_index": 133,
+          "start_char_index": 68,
+          "type": "char_location"
+        }
+      ],
+      "text": "Place a second order instead; UK orders over £30 still ship free.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1264,
+    "output_tokens": 93,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}
