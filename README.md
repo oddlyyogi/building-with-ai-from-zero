@@ -9,6 +9,7 @@ injection, and shipping it safely. Python 3.14 and the Anthropic Python SDK 2.20
 
 The root of this repository is the newest version of Shelf Help; each chapter's version is in `chapters/`:
 
+- [2. Prompts and JSON You Trust](chapters/02-prompts-and-json-you-trust)
 - [4. Build an Agent That Finishes](chapters/04-build-an-agent-that-finishes)
 
 ## Run it
