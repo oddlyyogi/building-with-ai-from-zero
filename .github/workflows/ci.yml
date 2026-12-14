@@ -1,0 +1,23 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install (no API key here, and none is needed)
+        run: pip install anthropic==2.20.0 python-dotenv==1.2.4 pydantic==2.14.4 numpy==2.5.5 rank-bm25==0.2.2 pytest==9.2.0
+      - name: No API keys in the repository
+        run: "! grep -rIlE 'sk-ant-[A-Za-z0-9_-]{8,}' --exclude-dir=.git ."
+      - name: Every file compiles
+        run: python -m compileall -q .
+      - name: Tests of every chapter, on recorded responses ($0)
+        run: |
+          for d in chapters/*/; do
+            if [ -d "$d/tests" ]; then
+              echo "== $d"; (cd "$d" && python -m pytest -q -p no:cacheprovider) || exit 1
+            fi
+          done

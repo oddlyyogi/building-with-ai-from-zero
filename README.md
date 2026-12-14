@@ -1,0 +1,28 @@
+# Building with AI: building-with-ai-from-zero
+
+[![ci](https://github.com/oddlyyogi/building-with-ai-from-zero/actions/workflows/ci.yml/badge.svg)](https://github.com/oddlyyogi/building-with-ai-from-zero/actions/workflows/ci.yml)
+
+The code for the **Building with AI** video course. One project, **Shelf Help** (a support assistant for a made-up
+online bookshop), grows chapter by chapter: a first Claude API call, prompts and structured JSON, tool use, an agent
+that finishes, answers from our own docs (RAG), better retrieval, evals, caching and batching, defences against prompt
+injection, and shipping it safely. Python 3.14 and the Anthropic Python SDK 2.20.0; the default model is Claude Haiku 5.5.
+
+The root of this repository is the newest version of Shelf Help; each chapter's version is in `chapters/`:
+
+- [4. Build an Agent That Finishes](chapters/04-build-an-agent-that-finishes)
+
+## Run it
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env    # then put your own key in .env (never commit it)
+```
+
+Every chapter folder is a complete project: `cd chapters/03-let-claude-call-your-code` and run the same commands.
+The tests run on recorded responses, so `pytest -q` needs no API key and costs nothing; that is also what CI runs.
+
+## License
+
+MIT
