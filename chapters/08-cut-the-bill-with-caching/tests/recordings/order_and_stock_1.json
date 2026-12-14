@@ -1,0 +1,56 @@
+{
+  "id": "msg_011ChxnDYtF9pUuD6jJDqzmc",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS+gUKEAgUGAI4AUIIdGhpbmtpbmcSDCQRqKE9DJKYqYerwxoMzzJUfAMG+uq4MhZmIjDtVanOPrgiZz7RpIbU3K9xvX3NmciG+zqcLz23clOvvaCw3tRBWY7fc6GqjwNENdsqlwVQjcCswf0UdJsMOcFhXtd8CFG5cMCVFeYv1zsUwDCZNvjR/OlH+LJUyKewxoSdFO4CBf3/KAzVQxjXYMrU0xqu2LW27lPSu8E/aNBqy+ZhP1DE6bLUVCN8EBbwAZADpU3toW4f8nl2sluq6nUiYam5HICAZn48AqlzgRLn7ePaYySDR1FgYVhmi0UHy6VYfreo6vc1NCec8eYNTSgFzqjkOJseFo1pSR4RNddQXTHQ2+hLLntXUnDyf0ri8uVSqF3EdqiH2CYECkuggEhv4k5rFjXbuchhZAQBL69PEb0zFuxG6ESGcUkXDq8FRcq9INVHgyGxvu9ciE/0RJExW88U8tuG0IVy66SXD/pRr3Yx/LX05HS97wJphLZzL04/nGcYSFyMhfLq16BXYr33qtoimA5QRbU5A3PQNkGKCjMeJrHjBgSPXTyVvF6psqCJSSgKytSvGyls2wlREY+mebYXrAVbWO3A/NkLz+ehhKV5T5mC0y4T9PyK+xW9VaFVSz7UzTqNYGe75kJZhvZQ02L1QN40MCagZ6FnCAf2FvuAP/eJbu0FU+4vaP4WEeHWp8L8wZLW3slXMz4LgTPAW9apbfPd9qemriFiMpQrOZvD+nqUWqRffbeIrPh94HsX0/GPKR24yi703s2MHprQSsohfdCnuMgVhH5lVBQuu92kNcnTsyGuzrYMi7DrtVHNRiKy818x7GwNPaZqiekMLH2LBn2cgbsa/6Q7PX9tAvmcaTJcVY6Rf6Z+9vrG4gspPk+CGa6dhrFliNFerGPIG1RmA8yqlFbu8f++5jbr1KaiyrPgiJXigbOyAv01UjLJaBU7UYLijAthb7hj2ebbpnawPDCRvwX2HUl+lZodFHI6Gt2uoWvOE38YAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "toolu_01WShG59o324qKAjHxj3gip9",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "order_id": "SH-1042"
+      },
+      "name": "get_order",
+      "type": "tool_use"
+    },
+    {
+      "id": "toolu_01GAGBoBhQxZpwgTvWNw1FWf",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "text": "Salt and Stars"
+      },
+      "name": "search_books",
+      "type": "tool_use"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 687,
+    "output_tokens": 147,
+    "output_tokens_details": {
+      "thinking_tokens": 43
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

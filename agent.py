@@ -5,6 +5,7 @@ import json
 import anthropic
 from dotenv import load_dotenv
 
+from costs import LoggedClient
 from tools import AGENT_TOOLS, RISKY, run_tool
 
 MODEL = "claude-haiku-5-5"
@@ -119,7 +120,7 @@ if __name__ == "__main__":
     parser.add_argument("--max-turns", type=int, default=6)
     args = parser.parse_args()
     load_dotenv()
-    client = anthropic.Anthropic()
+    client = LoggedClient(anthropic.Anthropic(), task="agent")
     status, final = run_agent(client, args.question,
                               max_turns=args.max_turns)
     print("".join(b.text for b in final.content if b.type == "text"))

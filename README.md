@@ -15,6 +15,7 @@ The root of this repository is the newest version of Shelf Help; each chapter's 
 - [4. Build an Agent That Finishes](chapters/04-build-an-agent-that-finishes)
 - [5. Answer From Your Own Docs](chapters/05-answer-from-your-own-docs)
 - [6. Fix Retrieval That Misses](chapters/06-fix-retrieval-that-misses)
+- [8. Cut the Bill With Caching](chapters/08-cut-the-bill-with-caching)
 
 ## Run it
 

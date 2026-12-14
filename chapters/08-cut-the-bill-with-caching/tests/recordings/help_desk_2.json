@@ -1,0 +1,33 @@
+{
+  "id": "msg_011ChzkovHpwgynoPqhtCVq2",
+  "container": null,
+  "content": [
+    {
+      "text": "Yes, if the order is still \"processing,\" you can change the delivery address under Account > Orders. Once an order has shipped, we can't change the address because it's already with the courier.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3459,
+    "inference_geo": "global",
+    "input_tokens": 21,
+    "output_tokens": 55,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -5,3 +5,4 @@ __pycache__/
 shop.db
 index.npz
 index_ctx.npz
+logs/

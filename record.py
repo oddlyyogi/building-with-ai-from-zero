@@ -6,6 +6,9 @@ from dotenv import load_dotenv
 
 import agent
 import answer
+import help_desk
+from evals.judge import judge
+from rag.chunk import load_chunks
 import assistant
 import prompts
 import seed
@@ -67,3 +70,10 @@ if __name__ == "__main__":
     save("rerank_add_book.json", recorder.seen[0])
     save("add_book_no_docs.json", answer.ask(client, answer.ADD_BOOK))
     save("add_book_docs.json", answer.ask(client, answer.ADD_BOOK, hits))
+    gift_card = [c for c in load_chunks() if c["id"] == "gift-cards-3"]
+    recorder = Recorder(client)
+    judge(recorder, "Do gift cards expire?", gift_card,
+          "No, Shelf Help gift cards never expire.")
+    save("judge_wrong_answer.json", recorder.seen[0])
+    for n, question in enumerate(help_desk.QUESTIONS[:2], 1):
+        save(f"help_desk_{n}.json", help_desk.ask(client, question))

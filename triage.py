@@ -16,6 +16,47 @@ SYSTEM = (
     "Read the email in <email> and fill in the ticket fields."
 )
 
+GUIDE = """<guide>
+Categories:
+- late_delivery: an order has not arrived, is late, or is marked
+  delivered but the customer does not have it.
+- damaged_item: a book arrived damaged (torn, bent, wet, loose pages),
+  misprinted (pages missing, blank or repeated) or it is the wrong
+  book. A wrong book is damaged_item, not other.
+- book_question: a question about books we sell: titles, authors,
+  editions, formats, series, what to read.
+- other: everything else, for example accounts, sign-in, payments,
+  gift cards, discount codes, ebook downloads and shipping questions.
+
+Urgency:
+- high: the customer needs it by a date in the next seven days (a
+  birthday, a present, an exam, a meeting), or says this is not their
+  first message about the problem.
+- normal: something has gone wrong, with no deadline, and it is the
+  first message about it.
+- low: a question or request where nothing has gone wrong yet.
+Anger or exclamation marks alone do not make a ticket high.
+
+Order id:
+- Our order ids are SH- followed by four digits. Write them that way
+  even if the customer did not: "sh2004" and "SH 2004" are SH-2004.
+- If there is no order number in the email, use null. Never invent one.
+
+Summary: one short sentence a colleague can act on, with the order id
+and the book title when the email gives them.
+
+Examples:
+- "My copy of Tide Lines came with the last chapter missing, order
+  sh0977." -> damaged_item, normal, SH-0977.
+- "Order SH-0990 was due Monday and my book group meets on Thursday!"
+  -> late_delivery, high, SH-0990.
+- "Do you sell signed copies?" -> book_question, low, null.
+</guide>"""
+
+# Stable instructions first, cached; only the email changes per call.
+CACHED_SYSTEM = [{"type": "text", "text": f"{SYSTEM}\n\n{GUIDE}",
+                  "cache_control": {"type": "ephemeral"}}]
+
 
 class Ticket(BaseModel):
     category: Literal[
@@ -45,13 +86,13 @@ def naive_ticket(client, email):
     return json.loads(text)
 
 
-def request_ticket(client, email):
+def request_ticket(client, email, model=MODEL, effort="low"):
     """Ask Claude for a Ticket; returns the whole parsed Message."""
     return client.messages.parse(
-        model=MODEL,
+        model=model,
         max_tokens=1000,
-        output_config={"effort": "low"},
-        system=SYSTEM,
+        output_config={"effort": effort},
+        system=CACHED_SYSTEM,
         messages=[
             {"role": "user", "content": f"<email>\n{email}\n</email>"}
         ],
@@ -59,9 +100,9 @@ def request_ticket(client, email):
     )
 
 
-def triage(client, email):
+def triage(client, email, model=MODEL):
     """Return a validated Ticket, or raise if the reply was cut off."""
-    message = request_ticket(client, email)
+    message = request_ticket(client, email, model)
     if message.stop_reason != "end_turn":
         raise ValueError(f"no ticket: stop_reason={message.stop_reason}")
     return message.parsed_output
