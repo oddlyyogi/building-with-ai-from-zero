@@ -1,0 +1,30 @@
+{"question": "I keep getting LOGIN-423 when I sign in", "chunk": "account-2"}
+{"question": "Checkout says PAY-402. What now?", "chunk": "payments-3"}
+{"question": "My download page shows EB-410", "chunk": "ebooks-3"}
+{"question": "Is RT-48213 still valid next month?", "chunk": "returns-2"}
+{"question": "Who can use STUDY15?", "chunk": "discounts-3"}
+{"question": "Where do I type SHELF-7KQ2-M9XD?", "chunk": "gift-cards-2"}
+{"question": "Does WELCOME10 work on gift cards?", "chunk": "discounts-2"}
+{"question": "How long does delivery take?", "chunk": "shipping-3"}
+{"question": "How long until my money is back in my bank account?", "chunk": "refunds-2"}
+{"question": "I sent a book back. How long before you pay me?", "chunk": "returns-3"}
+{"question": "I ordered a book that isn't released yet. Can I still cancel?", "chunk": "preorders-3"}
+{"question": "Can I cancel an order that hasn't left yet?", "chunk": "orders-3"}
+{"question": "Do I have to send the torn book back?", "chunk": "damaged-books-2"}
+{"question": "Will I get a new copy if pages are missing?", "chunk": "damaged-books-3"}
+{"question": "My parcel is late, what happens next?", "chunk": "late-orders-2"}
+{"question": "My parcel isn't late yet but I'm worried", "chunk": "late-orders-1"}
+{"question": "Can I get a refund for the postage on a book I didn't like?", "chunk": "returns-3"}
+{"question": "How fast will a manager reply?", "chunk": "contact-4"}
+{"question": "Do I pay VAT on EU orders?", "chunk": "shipping-1"}
+{"question": "Do gift cards run out?", "chunk": "gift-cards-3"}
+{"question": "The release date moved. What happens to my order?", "chunk": "preorders-4"}
+{"question": "When does the money leave my account for a book that isn't out yet?", "chunk": "preorders-1"}
+{"question": "Some pages are printed twice. Is that a misprint?", "chunk": "damaged-books-1"}
+{"question": "Tracking says delivered but nothing came", "chunk": "late-orders-4"}
+{"question": "It's three weeks since it shipped and still nothing. Do I get my money back?", "chunk": "late-orders-3"}
+{"question": "Can I read your ebooks on a Kindle?", "chunk": "ebooks-1"}
+{"question": "How many times can I download an ebook?", "chunk": "ebooks-2"}
+{"question": "Can I pay with Apple Pay?", "chunk": "payments-1"}
+{"question": "Do you buy used books?", "chunk": "stock-4"}
+{"question": "Can I use two codes on one order?", "chunk": "discounts-1"}

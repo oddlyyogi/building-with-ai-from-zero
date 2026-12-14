@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+shop.db
+index.npz
+index_ctx.npz

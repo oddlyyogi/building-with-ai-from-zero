@@ -29,6 +29,12 @@ def load_chunks(folder=DOCS):
             for chunk in chunk_page(path)]
 
 
+def with_context(chunk, contexts):
+    """The chunk text with its generated context in front, if we have one."""
+    context = contexts.get(chunk["id"])
+    return f"{context}\n{chunk['text']}" if context else chunk["text"]
+
+
 if __name__ == "__main__":
     chunks = load_chunks()
     pages = {chunk["page"] for chunk in chunks}

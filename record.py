@@ -28,6 +28,11 @@ class Recorder:
         self.seen.append(message)
         return message
 
+    def parse(self, **params):
+        message = self.real.messages.parse(**params)
+        self.seen.append(message)
+        return message
+
 
 def save(name, message):
     (OUT / name).write_text(message.to_json(indent=2) + "\n")
@@ -56,7 +61,9 @@ if __name__ == "__main__":
               run=agent.run_agent, approve=lambda block: True)
     save_loop("refund_declined", agent.LOOSE_PAGES, client,
               run=agent.run_agent, approve=lambda block: False)
-    from rag.search import Searcher  # loads the embedding model
-    hits = Searcher().search(answer.ADD_BOOK)
+    from rag.retrieve import Retriever  # loads the embedding model
+    recorder = Recorder(client)
+    hits = Retriever(recorder).search(answer.ADD_BOOK)
+    save("rerank_add_book.json", recorder.seen[0])
     save("add_book_no_docs.json", answer.ask(client, answer.ADD_BOOK))
     save("add_book_docs.json", answer.ask(client, answer.ADD_BOOK, hits))

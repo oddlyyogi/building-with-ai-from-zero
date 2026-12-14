@@ -22,8 +22,8 @@ def top_k(query_vector, ids, vectors, k=3):
 class Searcher:
     """Holds the model, the index and the chunks, ready for questions."""
 
-    def __init__(self, path=INDEX):
-        self.model = load_model()
+    def __init__(self, path=INDEX, model=None):
+        self.model = model or load_model()
         self.ids, self.vectors = load_index(path)
         self.chunks = {chunk["id"]: chunk for chunk in load_chunks()}
 

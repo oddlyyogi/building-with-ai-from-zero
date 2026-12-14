@@ -77,7 +77,7 @@ def show(message):
 
 
 if __name__ == "__main__":
-    from rag.search import Searcher  # loads the embedding model
+    from rag.retrieve import Retriever  # loads the embedding model
 
     parser = argparse.ArgumentParser()
     parser.add_argument("question", nargs="?", default=ADD_BOOK)
@@ -88,7 +88,6 @@ if __name__ == "__main__":
     if args.no_docs:
         show(ask(client, args.question))
     else:
-        hits = Searcher().search(args.question)
-        for hit in hits:
-            print(f"found {hit['id']} ({hit['score']:.2f})")
+        hits = Retriever(client).search(args.question)
+        print("found", ", ".join(hit["id"] for hit in hits))
         show(ask(client, args.question, hits))

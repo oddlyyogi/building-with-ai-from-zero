@@ -1,0 +1,46 @@
+{
+  "id": "msg_011Chxng4LWvUjD1mzaFajaQ",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS0QUKEAgUGAI4AUIIdGhpbmtpbmcSDAx3JndksUKrz0Q3ZxoMbstQ9u7xhDeYDKy2IjDW/6CNVveUsjah6ixIUZ/5fc2utzJRcshmliA6RX+PUHuxMW40WHXdX+mWbbMJgIsq7gT2gRGiUpqGSAXfrQlV6Zafo0gaji68LwGNihbUY+SqZl6SuM0W+aCCvIgFPzjeoh/eJkEUoToVUQigHL0YLuTJNJggBgZv2LT3p3IyFxmdYOXiiKYx8ueFUIwHeVaYi0xCs4cNHmn3etX20rpy1HrfGPerx4BesjlNHU8gr7+UCFC/mjltgFuHa7WFhFZYgbuUOn0/aCqJYh5b/CgInoRzD9So3MCc6vMhkYEb15rqHt9pA8roUFYlal0ZCGqK7k9hRWn60t3JuLPUrY2YKPTcLV0LIHqBrpQ8+f5wS0PKoXdHLM3TwIaeB/iq841a9FhwprGegnBvRwjlfrxErlDWU/IM/7qHUX8nWviS/xY+23keVeEkoh9T/HnocApomvXumcZTBZnj0V+DSHm8ugE+WGoxR6FzLMt42JEKYASF4UYJFGTfWJOUiL4dTAyaOZXWzP02N3KPZBvcJcZuOdFynop+Whs6nzA0CqKwgEWapevbc6tFEz31FWUePcvDMuUV6xDYQvpNytkT/CChpz//nQFedJaoO9pLB+LrDPOwBc/Rd/4/5fVzUR96EroJnx4YUSM7+jTNgkVFemR+jtpwtt16Y36s3XlDrYwBTLuIq2z1+bi2p89vF8OTDWLE+PguZxza3A89CijzssIdQXBVFeG1B2QA42IYtU3Tc8cuf+yCzy15FG340+eiAr3jVe96ezKjmTsSXmYjTSG5iG0DLj19yrGlMOvKbvZSfg1meVkp9Pm9ySxHN4TsAKdq3pSlE83tRAj8GdedWVvSVuPUNB4LhQVIVqu9zrKUgCb48uNvPGAK8OyVq7NPBWNMGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "toolu_01QTseF8UW9aftDPxrZE49zx",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "order_id": "SH-1077",
+        "reason": "Delivered with three loose pages (damaged/misprinted book)"
+      },
+      "name": "issue_refund",
+      "type": "tool_use"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1329,
+    "inference_geo": "global",
+    "input_tokens": 224,
+    "output_tokens": 143,
+    "output_tokens_details": {
+      "thinking_tokens": 45
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

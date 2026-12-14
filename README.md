@@ -14,6 +14,7 @@ The root of this repository is the newest version of Shelf Help; each chapter's 
 - [3. Let Claude Call Your Code](chapters/03-let-claude-call-your-code)
 - [4. Build an Agent That Finishes](chapters/04-build-an-agent-that-finishes)
 - [5. Answer From Your Own Docs](chapters/05-answer-from-your-own-docs)
+- [6. Fix Retrieval That Misses](chapters/06-fix-retrieval-that-misses)
 
 ## Run it
 
