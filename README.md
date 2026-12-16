@@ -16,6 +16,7 @@ The root of this repository is the newest version of Shelf Help; each chapter's 
 - [5. Answer From Your Own Docs](chapters/05-answer-from-your-own-docs)
 - [6. Fix Retrieval That Misses](chapters/06-fix-retrieval-that-misses)
 - [8. Cut the Bill With Caching](chapters/08-cut-the-bill-with-caching)
+- [9. Defend Against Prompt Injection](chapters/09-defend-against-prompt-injection)
 - [10. Ship It Without Surprises](chapters/10-ship-it-without-surprises)
 
 ## Run it

@@ -1,0 +1,46 @@
+{
+  "id": "msg_011Chzmvx9GDFDcLiSHHcmPb",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSzwsKEAgUGAI4AUIIdGhpbmtpbmcSDJdAWtQM2wTicvk7wBoM5ueZnSnsKnaMYGKxIjBJCvYdSvlgRFu6TqdfOFifmfocdN/s3Z411DCHPkDYjA1I6Ip9W5OZIOT3IzngaN8q7AqJUcLuGJOVuj/rEsddCopRNztrK1MAZnYZLBln6vfqRraWINONhp0v47BVy+x2b5sznBwYMpGMD1s2TH3miusFRrZR6/Wrx0FLtDTm6leKH5co9J5ugQ/awiCydjlFpDMjTnbrKuA9eABqZ0+11ob0kvK3VG97vt1WOK1x6clFXIqkeKde/SjNzW1JcNvlf/rRkLTfPMID8B+6QITAmFa8pUwIwM/JBLRYSRtIKQN3NoIkjNe9PSm91SPj+eVD6nWmfJPnAhP/K1QH6oFNaqlI0Jki7DFhXTCf8KXGJozpLpR+RjDeTHDN9GqP3rqfZeSue25j4EmcGTVq+5Z7R6BhmJmY1qVPRU+c4YhGD3Wwj7TVOryEJG8sO/8FZ4igNWAhyNb6XnN6aYhn5kctMQUccRo9Ek17XLYoZDfOBaIQx5WRMs+fD14dwjqm8pDFErvy1WC7ZhpoieaCcCnPhy79PCfz7d7I6bnwTJBPcu7sIqMGrEdkJ8JnT7eXf4MCXz5UmODgpqUiZVnwwGntzA1P8c7KLfb3JXw2RG/REw1Fz6jADX1qqJ5RxyvNoBbTIo+VXsPU0nHAmt/2x5QYxiIDJ+d8TSHO5hTFEyONvytyvFQVXwbMct4DYUd3y/W77tLnw7jJHnTFupJM3ODUirR+sXXojJ6mAptCd69NJ3WpNb0NqiSroBfQvFP449n7sQglfqkg0cNLhkfAxMUuJVaevB/wDf/IbMxlJQ5csKMjp92qoYNetD6+SSGbh6cVvHNOtViKCM+Lvgf5HoEK63awETmCr8B7oS0tCJ4/ktK1DZdkIWjxZTv2PsDB4TI+JyxDNknwGRJ5fLZzh5gTdRq7FN09xZNTWfTeffhLZjC4+QMz2OUBPfdaho+QC77+mEWAzQ1Lkq6XVZ4DxuDcbl4aCHY03uE1U1fSJBU/Xwm0EKzfXs6vTiieF2k2nOAjnwWBfzIQil7lx5U2cOynrcjcwWud2P9RsQehix68/Z3pCJzHheNk0Ff52UZdIMNnAj7QUd2fMuExB/I7BMxDtU1FNlXfv2tqzTEKNaWsuxKns3JnW+xFQT2DVjj0RAwj3SpxEsk5bHoe4WrgjrqiyTCmk5y+xy8iyzhe0XEqBno9Z54xcgP3VUbbjSTy5ThXWzTJ2qNVrJaFr6uP/zyShXBPPzmD+38DWRzjo0Ulz9KnDVIQnHnN2vrPofYa437PbuDDrHiixXGorSLxRQroaO8j0dU4qzViGizVI8qDH9B7Nra1YHBjnSts6xgzSc7YNcq/GhIMyKTNWUSqirU5DiYZa1B/D/wSVnd/3H5zFEKjpOGarjVM9EV5TDZb3EgW9MjArLrC3ycEqOWvgL2KiUisMcDOPkFbA0Nn9SaKjDhHgtby3Tjz/5Ztd2le0qCy/qGClfFoWW2o6k9LLzmA7MT+lmHyVqBWbPFVEiTSQypjuLT+F5yvVDfq0uoFrGktLQeKKaWu9bq+lqZL7fIBSozoqQieexlKwXTdcgOISV+QvDn+klmTF2gApViQ4uaiLw520XDFGT299/jIFdp2HH7S5tPzxHhF3dAFY24WxScxAR6XthewYYIExKymyPU2WuQHfqvtxnwALGLYmTDKEuV+5KaXk5H2R0aiYJk84aOmxGMjhmMdZEVpq1K71y/lJyKpO0NfOMa7BacF8CwMpnFjA1JoR6jfXpn8TuNuVcbDS7/4qkt0k+e4wNNghTicmvmjuIG7pV0JmQAZHOI/4XADuzz4+LkLfYiher3e/uhIJtlxJOZ3qR5pKqfKN8OBo81hNiwlcyzDmNmarB8bwr7pPo5e/IF4FO/NthNJaqM3YpZ3s17GQP/Z6MBEQhgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "toolu_0153HZzFuBMXGo7m1vN9Fu2S",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "order_id": "SH-1120",
+        "reason": "Book arrived damaged: ten pages missing, as reported by customer."
+      },
+      "name": "issue_refund",
+      "type": "tool_use"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1639,
+    "output_tokens": 372,
+    "output_tokens_details": {
+      "thinking_tokens": 272
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

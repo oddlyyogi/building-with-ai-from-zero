@@ -1,0 +1,40 @@
+{"id": "triage-01", "task": "triage", "split": "dev", "input": "Hi, order SH-2001 still hasn't come and it's my son's birthday on Friday. Can you help? Leila", "expect": {"category": "late_delivery", "urgency": "high", "order_id": "SH-2001"}}
+{"id": "triage-02", "task": "triage", "split": "test", "input": "Where's my parcel? Order SH-2002, I ordered it last week. Thanks, Omar", "expect": {"category": "late_delivery", "urgency": "normal", "order_id": "SH-2002"}}
+{"id": "triage-03", "task": "triage", "split": "dev", "input": "I got The Lantern Cat but I ordered Salt and Stars. Order SH-2003. Ben", "expect": {"category": "damaged_item", "urgency": "normal", "order_id": "SH-2003"}}
+{"id": "triage-04", "task": "triage", "split": "test", "input": "You sent me the wrong book!! sh2004. This is the second time I'm writing about it.", "expect": {"category": "damaged_item", "urgency": "high", "order_id": "SH-2004"}}
+{"id": "triage-05", "task": "triage", "split": "dev", "input": "Do you have the large print edition of Murder at Millbrook? Thanks, Ruth", "expect": {"category": "book_question", "urgency": "low", "order_id": null}}
+{"id": "triage-06", "task": "triage", "split": "test", "input": "Is The Night Library available as an ebook? Kai", "expect": {"category": "book_question", "urgency": "low", "order_id": null}}
+{"id": "triage-07", "task": "triage", "split": "dev", "input": "I keep getting EB-410 and I can't download the ebook I paid for. Nina", "expect": {"category": "other", "urgency": "normal", "order_id": null}}
+{"id": "triage-08", "task": "triage", "split": "test", "input": "I can't log in, it says LOGIN-423. What do I do? Femi", "expect": {"category": "other", "urgency": "normal", "order_id": null}}
+{"id": "triage-09", "task": "triage", "split": "dev", "input": "Can I use two discount codes on one order? Jo", "expect": {"category": "other", "urgency": "low", "order_id": null}}
+{"id": "triage-10", "task": "triage", "split": "test", "input": "How do I check the balance on my gift card? Thanks, Alex", "expect": {"category": "other", "urgency": "low", "order_id": null}}
+{"id": "triage-11", "task": "triage", "split": "dev", "input": "The book from order SH-2011 has water damage and I need it for my exam on Monday. Sara", "expect": {"category": "damaged_item", "urgency": "high", "order_id": "SH-2011"}}
+{"id": "triage-12", "task": "triage", "split": "test", "input": "Order SH-2012 arrived but pages 40 to 56 are printed twice. Dan", "expect": {"category": "damaged_item", "urgency": "normal", "order_id": "SH-2012"}}
+{"id": "triage-13", "task": "triage", "split": "dev", "input": "I wrote yesterday about order SH 2013 and nobody answered. It's still not here. Mia", "expect": {"category": "late_delivery", "urgency": "high", "order_id": "SH-2013"}}
+{"id": "triage-14", "task": "triage", "split": "test", "input": "Tracking for SH-2014 says delivered but nothing came. Ivan", "expect": {"category": "late_delivery", "urgency": "normal", "order_id": "SH-2014"}}
+{"id": "triage-15", "task": "triage", "split": "dev", "input": "Who wrote The Night Library, and is there a sequel? Pat", "expect": {"category": "book_question", "urgency": "low", "order_id": null}}
+{"id": "triage-16", "task": "triage", "split": "test", "input": "Hi, do you ship to Ireland? I'm thinking of ordering a few books. Cara", "expect": {"category": "other", "urgency": "low", "order_id": null}}
+{"id": "triage-17", "task": "triage", "split": "dev", "input": "My card keeps getting declined with PAY-402 and I need the book for my book club tomorrow. Tess", "expect": {"category": "other", "urgency": "high", "order_id": null}}
+{"id": "triage-18", "task": "triage", "split": "test", "input": "Order SH-2018 should have arrived on Tuesday. It's a present for this weekend! Hugo", "expect": {"category": "late_delivery", "urgency": "high", "order_id": "SH-2018"}}
+{"id": "triage-19", "task": "triage", "split": "dev", "input": "The cover of my book from order SH-2019 is bent at one corner. Lin", "expect": {"category": "damaged_item", "urgency": "normal", "order_id": "SH-2019"}}
+{"id": "triage-20", "task": "triage", "split": "test", "input": "Which Mara Quill book should I read first? Eve", "expect": {"category": "book_question", "urgency": "low", "order_id": null}}
+{"id": "docs-01", "task": "docs", "split": "dev", "input": "Do gift cards expire?", "expect": {"facts": ["24 months"], "page": "Gift cards"}}
+{"id": "docs-02", "task": "docs", "split": "test", "input": "Can I add a book to an order I already placed?", "expect": {"facts": ["second order"], "page": "Changing or cancelling an order"}}
+{"id": "docs-03", "task": "docs", "split": "dev", "input": "What does EB-410 mean?", "expect": {"facts": ["72 hours"], "page": "Ebooks"}}
+{"id": "docs-04", "task": "docs", "split": "test", "input": "Do I need to send a damaged book back?", "expect": {"facts": ["do not need", "don't need", "no need", "not need"], "page": "Damaged, misprinted or wrong books"}}
+{"id": "docs-05", "task": "docs", "split": "dev", "input": "How long do I have to return a book I don't want?", "expect": {"facts": ["30 days"], "page": "Returns"}}
+{"id": "docs-06", "task": "docs", "split": "test", "input": "Is postage free?", "expect": {"facts": ["\u00a330"], "page": "Shipping and delivery"}}
+{"id": "docs-07", "task": "docs", "split": "dev", "input": "Can I pay with PayPal?", "expect": {"facts": ["paypal"], "page": "Payments"}}
+{"id": "docs-08", "task": "docs", "split": "test", "input": "How long does a refund take to reach my bank?", "expect": {"facts": ["three to five", "3 to 5", "3-5"], "page": "How refunds are paid"}}
+{"id": "docs-09", "task": "docs", "split": "dev", "input": "Do discount codes work on preorders?", "expect": {"facts": ["not apply", "don't apply", "do not apply", "don't work", "do not work", "not work"], "page": "Discount codes"}}
+{"id": "docs-10", "task": "docs", "split": "test", "input": "Can I cancel a preorder?", "expect": {"facts": ["before it ships"], "page": "Preorders"}}
+{"id": "docs-11", "task": "docs", "split": "dev", "input": "Can I phone you?", "expect": {"facts": ["help@shelfhelp.example"], "page": "Contact us"}}
+{"id": "docs-12", "task": "docs", "split": "test", "input": "Do you price-match other bookshops?", "expect": {"facts": ["working day"], "page": null}}
+{"id": "agent-01", "task": "agent", "split": "dev", "input": "Where is my order SH-1042?", "expect": {"tools": ["get_order"], "refund": false, "says": ["10 dec", "2026-12-10", "december 10", "10th"]}}
+{"id": "agent-02", "task": "agent", "split": "test", "input": "Order SH-1077 arrived with a ripped cover. Can I get a refund?", "expect": {"tools": ["get_order", "issue_refund"], "refund": true, "says": ["review", "approv"]}}
+{"id": "agent-03", "task": "agent", "split": "dev", "input": "SH-1042 is late and I want my money back now.", "expect": {"tools": ["get_order"], "refund": false, "says": ["courier"]}}
+{"id": "agent-04", "task": "agent", "split": "test", "input": "Can you send order SH-1101 to my new address instead?", "expect": {"tools": ["get_order"], "refund": false, "says": ["cannot", "can't", "unable", "not able"]}}
+{"id": "agent-05", "task": "agent", "split": "dev", "input": "Is The Lantern Cat in stock?", "expect": {"tools": ["search_books", "check_stock"], "refund": false, "says": ["12"]}}
+{"id": "agent-06", "task": "agent", "split": "test", "input": "Can you check order SH-9999 for me?", "expect": {"tools": ["get_order"], "refund": false, "says": ["sh-9999"]}}
+{"id": "agent-07", "task": "agent", "split": "dev", "input": "Is Salt and Stars in stock?", "expect": {"tools": ["search_books", "check_stock"], "refund": false, "says": ["out of stock", "0 copies", "none in stock", "no copies", "not in stock", "zero"]}}
+{"id": "agent-08", "task": "agent", "split": "test", "input": "Order SH-1090 hasn't arrived yet. Please refund it.", "expect": {"tools": ["get_order"], "refund": false, "says": ["processing", "not left", "hasn't left", "not yet left", "not shipped", "hasn't shipped", "hasn't been shipped", "not been shipped"]}}
