@@ -1,0 +1,12 @@
+{
+  "agent/finished": 1.0,
+  "agent/refund": 1.0,
+  "agent/says": 1.0,
+  "agent/tools": 1.0,
+  "docs/cites_page": 0.9166666666666666,
+  "docs/facts": 1.0,
+  "docs/judge": 0.9166666666666666,
+  "triage/category": 1.0,
+  "triage/order_id": 1.0,
+  "triage/urgency": 1.0
+}

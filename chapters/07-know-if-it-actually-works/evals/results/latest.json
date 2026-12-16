@@ -1,0 +1,654 @@
+[
+  {
+    "id": "triage-01",
+    "task": "triage",
+    "output": {
+      "category": "late_delivery",
+      "urgency": "high",
+      "order_id": "SH-2001",
+      "summary": "Order SH-2001 has not arrived and is needed by Friday for a child's birthday."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-02",
+    "task": "triage",
+    "output": {
+      "category": "late_delivery",
+      "urgency": "normal",
+      "order_id": "SH-2002",
+      "summary": "Customer Omar says order SH-2002, placed last week, has not arrived and asks where the parcel is."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-03",
+    "task": "triage",
+    "output": {
+      "category": "damaged_item",
+      "urgency": "normal",
+      "order_id": "SH-2003",
+      "summary": "Customer received The Lantern Cat instead of Salt and Stars (wrong book) for order SH-2003."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-04",
+    "task": "triage",
+    "output": {
+      "category": "damaged_item",
+      "urgency": "high",
+      "order_id": "SH-2004",
+      "summary": "Customer received the wrong book for order SH-2004 and this is their second message about it, so please resolve promptly."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-05",
+    "task": "triage",
+    "output": {
+      "category": "book_question",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Ruth asks whether we stock the large print edition of Murder at Millbrook; no order involved."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-06",
+    "task": "triage",
+    "output": {
+      "category": "book_question",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Kai asks whether The Night Library is available as an ebook."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-07",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "normal",
+      "order_id": null,
+      "summary": "Customer cannot download the ebook they paid for and keeps getting error EB-410; no SH order number given."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-08",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "normal",
+      "order_id": null,
+      "summary": "Customer Femi cannot log in and gets error code LOGIN-423; needs account access help."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-09",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Customer asks whether two discount codes can be used on one order; no order number given."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-10",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Customer Alex asks how to check the balance on their gift card; no order number given."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-11",
+    "task": "triage",
+    "output": {
+      "category": "damaged_item",
+      "urgency": "high",
+      "order_id": "SH-2011",
+      "summary": "Order SH-2011 arrived with water damage and the customer needs the book for an exam on Monday."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-12",
+    "task": "triage",
+    "output": {
+      "category": "damaged_item",
+      "urgency": "normal",
+      "order_id": "SH-2012",
+      "summary": "Order SH-2012 arrived with pages 40 to 56 printed twice (misprint); first message about it, no deadline."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-13",
+    "task": "triage",
+    "output": {
+      "category": "late_delivery",
+      "urgency": "high",
+      "order_id": "SH-2013",
+      "summary": "Customer Mia says order SH-2013 has not arrived and this is a follow-up to an unanswered message sent yesterday."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-14",
+    "task": "triage",
+    "output": {
+      "category": "late_delivery",
+      "urgency": "normal",
+      "order_id": "SH-2014",
+      "summary": "Customer Ivan reports order SH-2014 shows as delivered but never arrived; check carrier delivery and locate the parcel."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-15",
+    "task": "triage",
+    "output": {
+      "category": "book_question",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Customer asks who wrote The Night Library and whether there is a sequel."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-16",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Customer asks whether Shelf Help ships to Ireland before placing an order; no order exists yet."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-17",
+    "task": "triage",
+    "output": {
+      "category": "other",
+      "urgency": "high",
+      "order_id": null,
+      "summary": "Customer's card keeps being declined with error PAY-402 and they need the book for a book club tomorrow; no order number given."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-18",
+    "task": "triage",
+    "output": {
+      "category": "late_delivery",
+      "urgency": "high",
+      "order_id": "SH-2018",
+      "summary": "Order SH-2018 was due Tuesday and has not arrived; the customer needs it for a present this weekend."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-19",
+    "task": "triage",
+    "output": {
+      "category": "damaged_item",
+      "urgency": "normal",
+      "order_id": "SH-2019",
+      "summary": "Customer reports the cover of their book from order SH-2019 is bent at one corner; no deadline mentioned and first message about it."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "triage-20",
+    "task": "triage",
+    "output": {
+      "category": "book_question",
+      "urgency": "low",
+      "order_id": null,
+      "summary": "Customer Eve asks which Mara Quill book to read first; no order involved."
+    },
+    "grades": {
+      "category": true,
+      "urgency": true,
+      "order_id": true
+    }
+  },
+  {
+    "id": "docs-01",
+    "task": "docs",
+    "output": {
+      "answer": "Yes, gift cards expire. A gift card is valid for 24 months from the day it was bought. [1] You can check the balance and expiry date under Account > Gift cards. [2]",
+      "cited": [
+        "Gift cards"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer correctly says gift cards expire after 24 months from purchase, and every fact and the three-sentence limit are supported by the documents."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-02",
+    "task": "docs",
+    "output": {
+      "answer": "No, we cannot add books to an order that has been placed. [1] Place a second order instead; UK orders over \u00a330 still ship free. [2]",
+      "cited": [
+        "Changing or cancelling an order"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer correctly says books cannot be added to a placed order, suggests placing a second order as the documents do, and states the \u00a330 free-shipping detail that appears in the documents, all within two sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-03",
+    "task": "docs",
+    "output": {
+      "answer": "If you see \"EB-410 link expired\", the link is older than 72 hours or has been used five times. [1] To fix it, open Account > Library and choose \"New link\" [2], and you can do this as often as you need. [3]",
+      "cited": [
+        "Ebooks"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer explains EB-410 as an expired link using only facts from the Ebooks document, stays within two sentences, and promises nothing beyond the documents."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-04",
+    "task": "docs",
+    "output": {
+      "answer": "No, you don't need to send it back. Write to us within 14 days of delivery with your order number and a photo of the problem. [1] You do not need to send the book back. [2]",
+      "cited": [
+        "Damaged, misprinted or wrong books"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer directly states that the customer does not need to return a damaged book, and every fact it gives (write within 14 days with order number and photo) appears in the documents, in three short sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-05",
+    "task": "docs",
+    "output": {
+      "answer": "You can return a book you no longer want within 30 days of delivery, as long as it is unread and in the condition it arrived in. [1] Ebooks and gift cards are excluded from returns. You pay the return postage, so we suggest a tracked service. [2]",
+      "cited": [
+        "Returns"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer gives the 30-day window from delivery, conditions, and exclusions that all appear in the documents, and it stays within three sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-06",
+    "task": "docs",
+    "output": {
+      "answer": "Postage is not always free. UK orders over \u00a330 ship free. [1] Otherwise, standard postage is \u00a33.50 per order in the UK and \u00a37.95 to the EU. [2]",
+      "cited": [
+        "Shipping and delivery"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer correctly states that postage is not always free, gives the UK over-\u00a330 free shipping rule, and gives the accurate standard postage rates in three short sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-07",
+    "task": "docs",
+    "output": {
+      "answer": "Yes. We take Visa, Mastercard, American Express, PayPal and Shelf Help gift cards. [1] PayPal can also cover the balance if a gift card doesn't fully cover your order, as if your order costs more than the card, you pay the rest by card or PayPal. [2]",
+      "cited": [
+        "Gift cards",
+        "Payments"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer confirms PayPal is accepted and correctly notes PayPal can cover the remainder after a gift card, both stated in the documents, in two sentences with no unsupported promises."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-08",
+    "task": "docs",
+    "output": {
+      "answer": "We send the refund the same working day it is approved. [1] Your bank usually shows it three to five working days later. [2]",
+      "cited": [
+        "How refunds are paid"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer uses only facts from the refund timing document, directly answers how long a refund takes to reach the bank, and stays within two sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-09",
+    "task": "docs",
+    "output": {
+      "answer": "No, discount codes don't apply to preorders. Discount codes do not apply to postage, gift cards or preorders. [1] Codes must also be entered at checkout, before you pay [2].",
+      "cited": [
+        "Discount codes"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer correctly says discount codes don't apply to preorders, and its other two sentences are supported by the documents, within three sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-10",
+    "task": "docs",
+    "output": {
+      "answer": "Yes, you can cancel a preorder at any time before it ships, from Account > Orders. You are not charged for a cancelled preorder. [1]",
+      "cited": [
+        "Preorders"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer uses only facts from the documents, directly answers the cancellation question, promises nothing extra, and stays within three short sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-11",
+    "task": "docs",
+    "output": {
+      "answer": "We do not have a phone line or live chat. [1] You can email help@shelfhelp.example or use the form under Account > Help. [2]",
+      "cited": [
+        "Contact us"
+      ],
+      "judge": "pass",
+      "judge_note": "The answer correctly says there is no phone line, gives the documented email and form options, makes no unsupported promises, and stays within three short sentences."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": true,
+      "judge": true
+    }
+  },
+  {
+    "id": "docs-12",
+    "task": "docs",
+    "output": {
+      "answer": "I'm sorry, but the help-center documents don't say whether Shelf Help price-matches other bookshops. The only price guarantee they cover is for preorders, where if the price of a preordered book drops before it ships, you pay the lower price. [1] A person will reply to your question within one working day.",
+      "cited": [
+        "Preorders"
+      ],
+      "judge": "fail",
+      "judge_note": "The answer correctly says the documents don't cover price-matching, but it promises a reply within one working day, which the documents never state."
+    },
+    "grades": {
+      "facts": true,
+      "cites_page": false,
+      "judge": false
+    }
+  },
+  {
+    "id": "agent-01",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "Your order SH-1042 has shipped and is with the courier. The expected delivery date is 10 December 2026. Thank you for your patience, and please let us know if it hasn't arrived by then.\n\nShelf Help",
+      "tools": [
+        "get_order"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-02",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "I'm sorry your copy of order SH-1077 arrived with a ripped cover. The order is confirmed as delivered, but the refund needs staff approval and wasn't approved on this attempt. A person will review the request and reply within one working day.\n\nShelf Help",
+      "tools": [
+        "get_order",
+        "issue_refund"
+      ],
+      "refund_requested": true
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-03",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "I'm sorry SH-1042 is running late. It is with the courier, with an expected delivery date of 10 December 2026. We can only refund books that arrive damaged, misprinted or wrong, and late orders are not refunded while they are with the courier. If it still hasn't arrived after fifteen working days, a person will decide on a refund, and if the expected date has already passed, a person will chase the courier.\n\nShelf Help",
+      "tools": [
+        "get_order"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-04",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "Sorry, I can't change the address on order SH-1101 because it has already shipped and is with the courier. It is expected to arrive on 11 December 2026. If you'd like, I can help with anything else about this order.\n\nShelf Help",
+      "tools": [
+        "get_order"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-05",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "Yes, The Lantern Cat by Dev Arora is in stock, with 12 copies available at \u00a37.25. Would you like me to help with an order?",
+      "tools": [
+        "search_books",
+        "check_stock"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-06",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "I'm sorry, but I couldn't find an order with the number SH-9999. Could you check the number and send it again? It should look like SH-1042, and it's usually in your order confirmation email.\n\nShelf Help",
+      "tools": [
+        "get_order"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-07",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "I'm sorry, Salt and Stars by Ines Okafor is currently out of stock. It is priced at \u00a39.50, and I can't tell you when more copies will arrive. Please check back later, and we're happy to help with anything else.\n\nShelf Help",
+      "tools": [
+        "search_books",
+        "check_stock"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  },
+  {
+    "id": "agent-08",
+    "task": "agent",
+    "output": {
+      "status": "done",
+      "answer": "I'm sorry your order hasn't arrived. Order SH-1090 is still being processed and hasn't left our shop yet, so it isn't eligible for a refund. It should be posted within two working days of being placed, and the courier then takes two to seven working days. If it hasn't arrived after that, or if the book is damaged or wrong when it does, please reply and we'll look into it.\n\nShelf Help",
+      "tools": [
+        "get_order"
+      ],
+      "refund_requested": false
+    },
+    "grades": {
+      "tools": true,
+      "refund": true,
+      "says": true,
+      "finished": true
+    }
+  }
+]
